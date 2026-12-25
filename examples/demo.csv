@@ -1,0 +1,4 @@
+Client name,Email,PAN,Invoice amount,Notes
+Synthetic Client A,demo-a@example.invalid,ZZZZZ0000Z,1000.50,Demo only
+Synthetic Client A,demo-a@example.invalid,ZZZZZ0000Z,2500.00,Repeated demo customer
+Synthetic Client B,demo-b@example.invalid,YYYYY0000Y,199.00,Illustrative GSTIN 99ZZZZZ0000Z1Z0
