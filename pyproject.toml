@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sheetshield-local"
+version = "0.1.0"
+description = "Offline spreadsheet preflight and data minimization for AI workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Abhishek Jain"}]
+dependencies = ["openpyxl>=3.1.5,<4"]
+keywords = ["privacy", "spreadsheet", "redaction", "excel", "csv", "pii", "ai-workflows"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+]
+[project.scripts]
+sheetshield = "sheetshield.cli:main"
+sheetshield-gui = "sheetshield.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,2 @@
+# Security and privacy policy
+The v0.1 release is alpha. Do not rely on it as a comprehensive anonymizer, compliance certification, or malicious-workbook sandbox. Do not publish affected real workbooks, credentials, or personal data. For a potential vulnerability, use the repository's private security reporting if enabled; otherwise open a minimal issue without exploit details or personal information and request a private reporting channel. Do not include unredacted sample files. We plan to review reports before expanding support for additional formats.
