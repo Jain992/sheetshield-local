@@ -1,0 +1,9 @@
+# Third-party components and provenance
+
+The source code in this pre-release is an adaptation of SheetShield Local 0.1.0, retained under the original MIT license with the original Abhishek Jain copyright notice in LICENSE.
+
+Runtime testing used Python 3.12.16; openpyxl 3.1.5 (installed metadata identifies MIT; https://pypi.org/project/openpyxl/3.1.5/); and openpyxl's transitive dependency et-xmlfile 2.0.0 (installed metadata identifies MIT; https://pypi.org/project/et-xmlfile/2.0.0/). Project packaging uses setuptools (local version 84.2.1, metadata license expression MIT; https://pypi.org/project/setuptools/84.2.1/). Python, these libraries and packaging tools are **not bundled** or redistributed in the prepared archives. The desktop interface uses the local Python/Tk installation if present; it is not bundled.
+
+Do not rely on the metadata of one version to infer the license of every future version. Refer to the exact official distribution's license and notices before redistributing any dependency, and retain its full required notices. Existing public CI definition references third-party GitHub Actions checkout and setup-python, but their code is not copied or bundled. Revalidate the notices and security status if dependencies or delivery form change.
+
+No third-party brand artwork, screenshots, datasets, or private spreadsheet inputs/outputs are included. The example data was generated for testing using fictional labels, placeholders, reserved example domains and fictional-use phone examples. The demo and code package do not claim affiliation with any tax authority, AI product, spreadsheet vendor, or external platform. The CellCurtain Local display name (formerly SheetShield Local) is not a trademark-clearance opinion. Existing internal package names remain for compatibility.

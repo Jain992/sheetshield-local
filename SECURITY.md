@@ -1,2 +1,7 @@
-# Security and privacy policy
-The v0.1 release is alpha. Do not rely on it as a comprehensive anonymizer, compliance certification, or malicious-workbook sandbox. Do not publish affected real workbooks, credentials, or personal data. For a potential vulnerability, use the repository's private security reporting if enabled; otherwise open a minimal issue without exploit details or personal information and request a private reporting channel. Do not include unredacted sample files. We plan to review reports before expanding support for additional formats.
+# Security and privacy
+
+This is an alpha pre-release, experimental local data-minimization tool. It is not a comprehensive anonymizer, compliance certificate, or malicious-workbook sandbox. Do not consider any output safe solely because the JSON report contains no findings. Several layout and semantic limitations are known and unknown; inspect every output privately.
+
+For a suspected vulnerability, use the repository's private vulnerability reporting if available, otherwise raise a minimal issue requesting a private channel without exploit details, real identifiers, or confidential data. Reproduce with artificial fixtures only. Do not attach source or derived client spreadsheets, raw logs, or identifiable screenshots.
+
+Never send private records externally for review unless authorized, and check all applicable duties. See USE_AND_RISK_NOTICE.md and LICENSE. Do not assume open-source licensing removes security or legal obligations.
