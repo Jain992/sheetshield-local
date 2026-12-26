@@ -6,7 +6,7 @@ import sys
 from .core import ShieldError, scan, sanitize, write_report
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="sheetshield", description="Inspect spreadsheets locally before sharing with AI. Review is always required.")
+    parser = argparse.ArgumentParser(prog="sheetshield", description="CellCurtain Local (formerly SheetShield Local): local data minimization. Private review always required.")
     sub = parser.add_subparsers(dest="command", required=True)
     for name in ("scan", "sanitize"):
         p = sub.add_parser(name)
@@ -24,5 +24,5 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     except (ShieldError, OSError):
         # No exception traceback or sensitive filenames/contents on stderr.
-        print("SheetShield refused or could not complete the operation. Check input format, limits and that output/report paths are new and writable.", file=sys.stderr)
+        print("CellCurtain Local refused or could not complete the operation. Check input format, limits and that output/report paths are new and writable.", file=sys.stderr)
         return 2

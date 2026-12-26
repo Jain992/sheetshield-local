@@ -8,13 +8,13 @@ from .core import scan, sanitize, ShieldError
 
 def main() -> None:
     root = tk.Tk()
-    root.title("SheetShield | Offline spreadsheet review")
+    root.title("CellCurtain Local | PRIVATE REVIEW ONLY")
     root.geometry("780x600")
     root.minsize(640, 500)
     frame = ttk.Frame(root, padding=22)
     frame.pack(fill="both", expand=True)
-    ttk.Label(frame, text="SheetShield", font=("TkDefaultFont", 22, "bold")).pack(anchor="w")
-    ttk.Label(frame, text="Check and minimize spreadsheet data before you share it.").pack(anchor="w", pady=(4, 14))
+    ttk.Label(frame, text="CellCurtain Local", font=("TkDefaultFont", 22, "bold")).pack(anchor="w")
+    ttk.Label(frame, text="Experimental local data-minimization. Every output requires private review.").pack(anchor="w", pady=(4, 14))
     selected = tk.StringVar()
     row = ttk.Frame(frame)
     row.pack(fill="x")
@@ -40,7 +40,7 @@ def main() -> None:
                 report = scan(path, extra_columns=cols)
             else:
                 source = Path(path)
-                target = filedialog.asksaveasfilename(initialdir=str(source.parent), initialfile=source.stem + "-masked" + source.suffix,
+                target = filedialog.asksaveasfilename(initialdir=str(source.parent), initialfile="CellCurtain-private-review" + source.suffix,
                                                      defaultextension=source.suffix, filetypes=[("Spreadsheet", "*" + source.suffix)])
                 if not target:
                     return
@@ -48,16 +48,16 @@ def main() -> None:
             output.delete("1.0", tk.END)
             output.insert(tk.END, json.dumps(report, indent=2))
             if action != "scan":
-                messagebox.showinfo("Copy created", "The original is unchanged. Review the new file before sharing.")
+                messagebox.showinfo("Copy created", "The original is unchanged. PRIVATE REVIEW ONLY: sensitive data may remain. Inspect every output locally before any authorized sharing.")
         except (ShieldError, OSError):
             messagebox.showerror("File refused", "Check the input format and limits. Choose a new writable output path.")
     controls = ttk.Frame(frame)
     controls.pack(fill="x", pady=14)
     ttk.Button(controls, text="1. Scan file", command=lambda: show("scan")).pack(side="left", padx=(0, 10))
     ttk.Button(controls, text="2. Create masked copy", command=lambda: show("mask")).pack(side="left")
-    ttk.Label(frame, text="Counts only • no upload • manual review required", foreground="#215c45").pack(anchor="w")
+    ttk.Label(frame, text="Counts only • no upload • no anonymity guarantee • manual review required", foreground="#215c45").pack(anchor="w")
     output.pack(fill="both", expand=True, pady=(5, 0))
-    output.insert("1.0", "Choose a spreadsheet and scan it. This tool cannot identify every sensitive value.")
+    output.insert("1.0", "Choose a spreadsheet and scan it. This tool cannot identify every sensitive value. It is not a compliance guarantee or professional advice.")
     root.mainloop()
 
 if __name__ == "__main__":
