@@ -1,0 +1,11 @@
+# Use and risk notice — experimental pre-release
+
+This tool is supplied for optional local data minimization and testing. It is experimental and does not guarantee complete redaction, anonymity, security, data protection compliance, accuracy, or fitness for a particular purpose. Masked/pseudonymized data may remain personal data. The data owner or authorized user should determine whether processing and disclosure are lawful, verify permissions and confidentiality obligations, ensure suitable security and backups, and independently inspect and verify every output before use or transfer.
+
+Do not upload or publish source or review workbooks by default. Acquire dependencies separately from authorized, trusted sources. Never expose passwords, live personal data, customer files, identification numbers or reports in public issue submissions. A counts-only report can still be sensitive. Do not use the software for illegal activity or to circumvent legal, security, confidentiality, contractual or professional obligations.
+
+The application does not calculate or certify tax, legal, financial, payroll, investment or compliance results and does not provide professional advice. The output strips formulas and may alter or omit information; do not use it as the only copy of an accounting or statutory record. Consult a suitably qualified professional for any applicable legal/compliance determination.
+
+The software is provided under the MIT License, as-is, without warranty as set out in the license. The warranty and liability provisions apply only to the extent permitted by applicable law. Nothing in this notice purports to exclude any duty, right, liability, remedy or protection that cannot lawfully be excluded, or to exempt anyone from criminal liability. This notice is not a substitute for legal advice; it cannot prevent claims or guarantee immunity.
+
+CellCurtain Local (formerly SheetShield Local) and third-party product names are not an assertion of ownership of other marks or affiliation, sponsorship, approval or endorsement. Do not use existing third-party logos or copyrighted content without authorization. No trademark registration, worldwide name clearance or legal immunity is claimed. Review the applicable law, third-party rights and exact dependency versions before redistributing or using the software.
