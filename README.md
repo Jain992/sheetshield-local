@@ -1,5 +1,7 @@
 # SheetShield Local
 
+> **Safety advisory for v0.1:** Older versions may miss fields in multi-row reports and non-first-row headers. Review every output before sharing. No output is guaranteed anonymous.
+
 **Check a spreadsheet before you share it with AI.** A local-first, open-source project for finance teams, accountants and developers who work with tabular data. It produces a new review copy; your original stays intact.
 
 > Alpha release (0.1.0). This is a data-minimization helper, not a guarantee of anonymous or safe data. Always review the result; never share confidential material without authorization.
